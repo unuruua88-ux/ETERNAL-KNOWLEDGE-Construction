@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "ETERNAL KNOWLEDGE Construction",
+      "description": "ETERNAL KNOWLEDGE Construction provides design, planning, structural work, and project management services for residential and commercial projects.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "/assets/Logo.png",
+        "caption": "ETERNAL KNOWLEDGE Construction logo"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "ETERNAL KNOWLEDGE Construction",
+      "description": "Professional construction design, planning, structural work, and project management.",
+      "publisher": {
+        "@id": "#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "#construction-services",
+      "name": "ETERNAL KNOWLEDGE Construction Services",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Service",
+            "name": "Design and Planning",
+            "description": "Professional construction design and planning services.",
+            "provider": {
+              "@id": "#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Service",
+            "name": "Structural Work",
+            "description": "Reliable structural construction services built to last.",
+            "provider": {
+              "@id": "#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Service",
+            "name": "Project Management",
+            "description": "Construction project management focused on quality, time, and budget.",
+            "provider": {
+              "@id": "#organization"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
