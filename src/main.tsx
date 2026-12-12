@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import App from './App'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { Analytics } from "@vercel/analytics/react"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 import Project1 from './components/4.Project/Project1'
 import Project2 from './components/4.Project/Project2'

@@ -2,7 +2,7 @@
 
 ETERNAL KNOWLEDGE Construction is a responsive company website presenting construction services, project work, a message from the CEO, and a contact form.
 
-## What's included
+## What’s included
 
 - **Services:** Design and planning, structural work, and project management.
 - **Projects:** Featured machine maintenance, blacksmithing, and welding work.
