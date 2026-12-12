@@ -2,7 +2,7 @@
 
 ETERNAL KNOWLEDGE Construction is a responsive company website presenting construction services, project work, a message from the CEO, and a contact form.
 
-## What’s included
+## What's included
 
 - **Services:** Design and planning, structural work, and project management.
 - **Projects:** Featured machine maintenance, blacksmithing, and welding work.
@@ -42,4 +42,3 @@ Vite prints the local development URL in the terminal after the server starts.
 | `npm run dev` | Start the local development server |
 | `npm run build` | Type-check the project and create a production build |
 | `npm run preview` | Preview the production build locally |
-
