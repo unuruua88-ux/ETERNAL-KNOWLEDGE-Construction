@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -p tsconfig.json && vite build",
-    "sitemap": "node src/sitemap.js",
+    "generate:sitemap": "node src/sitemap.js",
     "preview": "vite preview"
   },
   "devDependencies": {
