@@ -1,11 +1,14 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import App from './App'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { Analytics } from "@vercel/analytics/react"
+
 import Project1 from './components/4.Project/Project1'
 import Project2 from './components/4.Project/Project2'
 import Project3 from './components/4.Project/Project3'
 import './style.css'
+
 
 const rootElement = document.getElementById("app");
 
